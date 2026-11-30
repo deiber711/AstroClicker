@@ -116,3 +116,9 @@ Si el archivo no existe, la app usa valores por defecto seguros y lo crea a part
 Este software está pensado para uso personal y pruebas. El uso de autoclickers puede estar prohibido en algunos juegos, plataformas o servicios en línea — revisa los términos de servicio correspondientes antes de usarlo.
 
 ## By Deiber
+
+## Licencia
+
+Copyright © 2026 deiber711.
+
+AstroClicker se distribuye bajo la Licencia Pública General de GNU, versión 3 (`GPL-3.0-only`). Consulta el archivo [LICENSE](LICENSE) para ver el texto completo.
